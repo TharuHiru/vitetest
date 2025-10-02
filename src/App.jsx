@@ -1,13 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import axios from 'axios';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import './App.css';
-import './index.css';
 import Swal from 'sweetalert2';
 import { BASE_URL, TIMEOUT } from '../config';
-
-//const base_URL = import.meta.env.VITE_API_BASE_URL;
-//const timeout = import.meta.env.VITE_TIMEOUT ? parseInt(import.meta.env.VITE_TIMEOUT, 10) : 300000;
 
 // Axios instance
 const api = axios.create({

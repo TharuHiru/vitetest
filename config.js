@@ -1,4 +1,4 @@
-export const BASE_URL = import.meta.env.VITE_API_BASE_URL;
-export const TIMEOUT = import.meta.env.VITE_TIMEOUT
-  ? parseInt(import.meta.env.VITE_TIMEOUT, 10)
-  : 300000;
+//This file is used to read the globl configs from the window object
+
+export const BASE_URL = window.configs?.BASE_URL || 'http://localhost:8080';
+export const TIMEOUT = window.configs?.TIMEOUT || 60000;
